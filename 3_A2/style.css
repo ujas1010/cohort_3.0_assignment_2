@@ -1,0 +1,308 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #0b0b0b;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.header {
+  text-align: center;
+  padding: 60px 20px 20px;
+}
+
+.logo-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+.logo-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.divider-line {
+  width: 60px;
+  height: 1px;
+  background-color: #ff7a00;
+}
+
+.divider-icon {
+  display: flex;
+  align-items: center;
+}
+
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.drinks-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.card {
+  position: relative;
+  flex: 1;
+  background: #0f0f0f;
+  border: 1.5px solid #1c1c1c;
+  border-radius: 16px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card.active {
+  border-color: #ff7a00;
+  box-shadow: 0 0 20px rgba(255, 122, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  border: 1px solid rgba(255, 122, 0, 0.4);
+  background: rgba(255, 122, 0, 0.05);
+  color: #ff7a00;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+
+.card-img-container {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.card-img-container img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.drink-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.drink-desc {
+  font-size: 12px;
+  color: #777777;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.drink-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ff7a00;
+}
+
+.chef-special {
+  display: flex;
+  background: #0f0f0f;
+  border: 1.5px solid #1c1c1c;
+  border-radius: 20px;
+  margin: 50px 0 70px;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  padding: 30px;
+}
+
+.special-img-container {
+  width: 260px;
+  height: 260px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.special-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.special-info {
+  padding-left: 40px;
+  flex: 1;
+  z-index: 2;
+}
+
+.special-tag {
+  color: #ff7a00;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.special-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.special-subtitle {
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.special-description {
+  font-size: 13px;
+  color: #888888;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.btn-explore {
+  display: inline-block;
+  border: 1.5px solid #ff7a00;
+  color: #ff7a00;
+  text-decoration: none;
+  padding: 8px 24px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-explore:hover {
+  background: #ff7a00;
+  color: #ffffff;
+}
+
+.leaf-pattern {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 20px;
+  border-top: 1px solid #1c1c1c;
+  margin-top: 40px;
+  font-size: 12px;
+  color: #555555;
+}
+
+.footer-center {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-center a {
+  color: #888888;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-center a:hover {
+  color: #ff7a00;
+}
+
+.dot {
+  color: #333333;
+}
+
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-circle {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  border: 1px solid #222222;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  color: #888888;
+  text-decoration: none;
+  font-size: 10px;
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.social-circle:hover {
+  border-color: #ff7a00;
+  color: #ff7a00;
+}
+
+@media (max-width: 900px) {
+  .drinks-grid {
+    flex-wrap: wrap;
+  }
+  .card {
+    min-width: 45%;
+  }
+  .chef-special {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  .special-info {
+    padding-left: 0;
+    padding-top: 20px;
+  }
+  .footer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    min-width: 100%;
+  }
+}
